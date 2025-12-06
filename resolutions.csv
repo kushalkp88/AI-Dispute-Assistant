@@ -1,0 +1,21 @@
+dispute_id,suggested_action,justification
+D001,Auto-refund,Duplicate charge suspected based on dispute description.
+D002,Escalate to bank,Failed transaction path; upstream investigation required.
+D003,Escalate to bank,Failed transaction path; upstream investigation required.
+D004,Mark as potential fraud,Indicators of unauthorized or fraudulent use.
+D005,Manual review,Refund seems initiated or expected; verify status.
+D006,Auto-refund,Duplicate charge suspected based on dispute description.
+D007,Escalate to bank,Failed transaction path; upstream investigation required.
+D008,Ask for more info,Insufficient clarity; need more information from customer.
+D009,Ask for more info,Insufficient clarity; need more information from customer.
+D010,Escalate to bank,Failed transaction path; upstream investigation required.
+D011,Ask for more info,Insufficient clarity; need more information from customer.
+D012,Ask for more info,Insufficient clarity; need more information from customer.
+D013,Auto-refund,Duplicate charge suspected based on dispute description.
+D014,Ask for more info,Insufficient clarity; need more information from customer.
+D015,Escalate to bank,Failed transaction path; upstream investigation required.
+D016,Ask for more info,Insufficient clarity; need more information from customer.
+D017,Manual review,Refund seems initiated or expected; verify status.
+D018,Auto-refund,Duplicate charge suspected based on dispute description.
+D019,Escalate to bank,Failed transaction path; upstream investigation required.
+D020,Auto-refund,Duplicate charge suspected based on dispute description.
